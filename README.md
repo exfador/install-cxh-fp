@@ -2,11 +2,11 @@
 
 # Установка CXH FP на Ubuntu
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovit-6b64.svg" alt="Установить" align="middle">](#установить) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-sostav-ustanovki-303a.svg" alt="Состав установки" align="middle">](#что-устанавливается) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-obnovleniya-f45c.svg" alt="Обновления" align="middle">](#повторный-запуск-и-обновления) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-sluzhba-cca9.svg" alt="Служба" align="middle">](#управление)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovit-6b64.svg" alt="Установить" align="absmiddle">](#установить) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-sostav-ustanovki-303a.svg" alt="Состав установки" align="absmiddle">](#что-устанавливается) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-obnovleniya-f45c.svg" alt="Обновления" align="absmiddle">](#повторный-запуск-и-обновления) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-sluzhba-cca9.svg" alt="Служба" align="absmiddle">](#управление)
 
-Мастер устанавливает [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-bota-dlya-funpay-ebfb.svg" alt="бота для FunPay" align="middle">](https://github.com/exfador/cxh-fp) на сервер, проверяет подпись релиза, готовит отдельное окружение Python и настраивает запуск через systemd. Интерфейс доступен на русском и английском.
+Мастер устанавливает [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-bota-dlya-funpay-ebfb.svg" alt="бота для FunPay" align="absmiddle">](https://github.com/exfador/cxh-fp) на сервер, проверяет подпись релиза, готовит отдельное окружение Python и настраивает запуск через systemd. Интерфейс доступен на русском и английском.
 
-В [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-versii-1-1-1-89d4.svg" alt="версии 1.1.1" align="middle">](https://github.com/exfador/install-cxh-fp/releases/tag/v1.1.1) исправлены остановка после выбора языка на Ubuntu 20.04 и сборка зависимости pyTelegramBotAPI. Версия установщика и версия самого бота могут отличаться.
+В [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-versii-1-1-1-89d4.svg" alt="версии 1.1.1" align="absmiddle">](https://github.com/exfador/install-cxh-fp/releases/tag/v1.1.1) исправлены остановка после выбора языка на Ubuntu 20.04 и сборка зависимости pyTelegramBotAPI. Версия установщика и версия самого бота могут отличаться.
 
 ## Перед началом
 
@@ -14,7 +14,7 @@
 - **Доступ** — интерактивный терминал, sudo, systemd и подключение к Ubuntu, GitHub, python.org и PyPI.
 - **Время** — первая сборка Python обычно занимает 10–20 минут. Число потоков зависит от доступной памяти.
 
-Мастер не обновляет ОС. Для Ubuntu 20.04 расширенные обновления доступны через [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-ubuntu-pro-esm-eb0d.svg" alt="Ubuntu Pro / ESM" align="middle">](https://ubuntu.com/security/esm).
+Мастер не обновляет ОС. Для Ubuntu 20.04 расширенные обновления доступны через [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-ubuntu-pro-esm-eb0d.svg" alt="Ubuntu Pro / ESM" align="absmiddle">](https://ubuntu.com/security/esm).
 
 ## Установить
 
@@ -47,7 +47,7 @@ bash cxh-fp-install.sh --check --language en
 | Домашняя папка | `/var/lib/cxh-fp` |
 | Служба | `cxh-fp.service` |
 
-Системный Python и глобальная локаль не меняются. PPA не добавляются, `get-pip.py` не скачивается и не запускается. Python собирается из исходников [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-python-3-11-16-5364.svg" alt="Python 3.11.16" align="middle">](https://www.python.org/downloads/release/python-31116/); SHA-256 закреплён в установщике.
+Системный Python и глобальная локаль не меняются. PPA не добавляются, `get-pip.py` не скачивается и не запускается. Python собирается из исходников [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-python-3-11-16-5364.svg" alt="Python 3.11.16" align="absmiddle">](https://www.python.org/downloads/release/python-31116/); SHA-256 закреплён в установщике.
 
 Релиз загружается из `exfador/cxh-fp`. Встроенный проверяющий код, системный Python и подписанный пакет Ubuntu `python3-cryptography` проверяют Ed25519-подпись закреплённым ключом, размер и SHA-256 архива, пути и типы ZIP-записей, точный список файлов и каждый хеш. Код проекта запускается только после проверки, от пользователя `coxerhub`. Зависимости устанавливаются из PyPI с закреплёнными версиями и хешами; готовые пакеты обязательны для всех зависимостей, кроме закреплённой `pyTelegramBotAPI 4.15.2`, доступной только исходным архивом. Её SHA-256 также проверяется; сборка выполняется от `coxerhub`, без автоматической загрузки дополнительных сборочных зависимостей.
 
@@ -70,7 +70,7 @@ sudo journalctl -u cxh-fp -n 50
 
 Установщик подтверждает готовность по маркеру текущего дочернего процесса, а не только по статусу systemd. Если подключение к FunPay или Telegram не установлено, он сообщает, что готовность не подтверждена. Данные сохраняются.
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kanal-proekta-56a5.svg" alt="Канал проекта" align="middle">](https://t.me/funpay_coxerhub) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-coxerhub-94de.svg" alt="COXERHUB" align="middle">](https://t.me/coxerhub)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kanal-proekta-56a5.svg" alt="Канал проекта" align="absmiddle">](https://t.me/funpay_coxerhub) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-coxerhub-94de.svg" alt="COXERHUB" align="absmiddle">](https://t.me/coxerhub)
 
 ## Development
 
