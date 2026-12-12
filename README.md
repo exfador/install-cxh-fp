@@ -1,19 +1,18 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/exfador/cxh-fp/v1.1/bot-profile/avatar.jpg" width="160" alt="CXH FP fox" />
-</p>
+![CXH FP Ubuntu](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-install-cxh-fp.png)
 
-# CXH FP · установка Telegram-бота FunPay на Ubuntu
+# Установка CXH FP на Ubuntu
 
-[![Installer checks](https://github.com/exfador/install-cxh-fp/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/exfador/install-cxh-fp/actions/workflows/quality.yml)
-[![CXH FP 1.1](https://img.shields.io/badge/CXH_FP-1.1-orange)](https://github.com/exfador/cxh-fp/releases/latest)
+**[Установить](#установить)** · [Состав установки](#что-устанавливается) · [Обновления](#повторный-запуск-и-обновления) · [Служба](#управление)
 
-Установка [CXH FP](https://github.com/exfador/cxh-fp) на собственный сервер: выбор русского или английского языка, проверенный релиз, отдельный Python и служба systemd.
+Мастер устанавливает [бота для FunPay](https://github.com/exfador/cxh-fp) на сервер, проверяет подпись релиза, готовит отдельное окружение Python и настраивает запуск через systemd. Интерфейс доступен на русском и английском.
 
-**Поддерживается Ubuntu 20.04, 22.04 и 24.04 LTS**, архитектуры x86_64 и aarch64. Нужны права sudo, работающий systemd, интерактивный терминал и доступ к Ubuntu, GitHub, python.org и PyPI. Первая сборка Python обычно занимает 10–20 минут; время зависит от сервера. Количество потоков ограничено доступной памятью.
+## Перед началом
 
-Для новых серверов выбирайте Ubuntu 22.04 или 24.04. Для Ubuntu 20.04 расширенные обновления безопасности доступны через [Ubuntu Pro / ESM](https://ubuntu.com/security/esm); установщик не обновляет ОС автоматически.
+- **Система** — Ubuntu 20.04, 22.04 или 24.04 LTS на x86_64 или aarch64. Для нового сервера выбирайте 22.04 или 24.04.
+- **Доступ** — интерактивный терминал, sudo, systemd и подключение к Ubuntu, GitHub, python.org и PyPI.
+- **Время** — первая сборка Python обычно занимает 10–20 минут. Число потоков зависит от доступной памяти.
 
-[Установка](#установить) · [Состав установки](#что-устанавливается) · [Обновления](#повторный-запуск-и-обновления) · [Управление службой](#управление)
+Мастер не обновляет ОС. Для Ubuntu 20.04 расширенные обновления доступны через [Ubuntu Pro / ESM](https://ubuntu.com/security/esm).
 
 ## Установить
 
@@ -83,3 +82,5 @@ python3 -m pytest tests -q
 ```
 
 Tests use generated signing keys and isolated temporary directories. They cover tampering, ZIP traversal, symlinks, private paths, case collisions, compression bombs, malformed manifests, signature/key mismatches, existing-data preservation and interrupted installation. These checks do not replace an actual server installation test. CI checks the distro bootstrap verifier on Ubuntu 20.04, 22.04 and 24.04. The Ubuntu 20.04 container additionally builds Python 3.11.16, verifies and installs the signed release, installs hash-locked dependencies as the service user, checks runtime imports and setup commands, and validates the systemd unit. A container test does not verify service startup on a full VM or live FunPay/Telegram authentication.
+
+[![Installer checks](https://github.com/exfador/install-cxh-fp/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/exfador/install-cxh-fp/actions/workflows/quality.yml)
