@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/exfador/cxh-fp/v1.1/bot-profile/avatar.jpg" width="160" alt="CXH FP fox" />
 </p>
 
-# 🦊 CXH FP · Ubuntu installer
+# CXH FP · установка Telegram-бота FunPay на Ubuntu
 
 [![Installer checks](https://github.com/exfador/install-cxh-fp/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/exfador/install-cxh-fp/actions/workflows/quality.yml)
 [![CXH FP 1.1](https://img.shields.io/badge/CXH_FP-1.1-orange)](https://github.com/exfador/cxh-fp/releases/latest)
@@ -12,6 +12,8 @@
 **Поддерживается Ubuntu 20.04, 22.04 и 24.04 LTS**, архитектуры x86_64 и aarch64. Нужны права sudo, работающий systemd, интерактивный терминал и доступ к Ubuntu, GitHub, python.org и PyPI. Первая сборка Python обычно занимает 10–20 минут; время зависит от сервера. Количество потоков ограничено доступной памятью.
 
 Для новых серверов выбирайте Ubuntu 22.04 или 24.04. Для Ubuntu 20.04 расширенные обновления безопасности доступны через [Ubuntu Pro / ESM](https://ubuntu.com/security/esm); установщик не обновляет ОС автоматически.
+
+[Установка](#установить) · [Состав установки](#что-устанавливается) · [Обновления](#повторный-запуск-и-обновления) · [Управление службой](#управление)
 
 ## Установить
 
