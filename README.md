@@ -1,5 +1,3 @@
-![CXH FP Ubuntu](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-install-cxh-fp.png)
-
 # Установка CXH FP на Ubuntu
 
 [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovit-6b64.svg" alt="Установить" align="absmiddle">](#установить) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-sostav-ustanovki-303a.svg" alt="Состав установки" align="absmiddle">](#что-устанавливается) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-obnovleniya-f45c.svg" alt="Обновления" align="absmiddle">](#повторный-запуск-и-обновления) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-sluzhba-cca9.svg" alt="Служба" align="absmiddle">](#управление)
